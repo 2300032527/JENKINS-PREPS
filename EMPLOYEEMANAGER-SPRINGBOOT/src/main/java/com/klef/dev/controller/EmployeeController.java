@@ -13,7 +13,7 @@ import com.klef.dev.service.EmployeeService;
 @RestController
 @RequestMapping("/employeeapi/")
 @CrossOrigin(origins = "*")
-public class EmployeeController {
+public class EmployeeController{
 
     @Autowired
     private EmployeeService employeeService;

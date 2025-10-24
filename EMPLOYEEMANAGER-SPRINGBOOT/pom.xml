@@ -13,6 +13,7 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<name>EMPLOYEEMANAGER-SPRINGBOOT</name>
 	<description>Employee Management System using Spring Boot</description>
+    <packaging>war</packaging>
 	<url/>
 	<licenses>
 		<license/>
@@ -73,6 +74,7 @@
 	</dependencies>
 
 	<build>
+	<finalName>employeespringapi</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './style.css';
+import config from './config.js';
 
 const EmployeeManager = () => {
   const [employees, setEmployees] = useState([]);
@@ -22,7 +23,7 @@ const EmployeeManager = () => {
   const [loading, setLoading] = useState(false);
 
   // Use hardcoded URL temporarily
-  const baseUrl = `http://localhost:8085/employeeapi`;
+  const baseUrl = `${config.url}/employeeapi`;
 
   useEffect(() => {
     fetchAllEmployees();
